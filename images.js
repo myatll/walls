@@ -1,7 +1,7 @@
 const repoOwner = "myatll";
 const repoName = "walls";
 const branch = "main";
-const folders = ["images/aero", "images/konachan"];
+const folders = ["images/aero", "images/konachan", "images/unsorted"];
 const imagesPerRow = 4;
 const rowsPerPage = 6;
 const imagesPerPage = imagesPerRow * rowsPerPage;
@@ -53,7 +53,7 @@ function createFilters(images) {
     const filters = document.createElement('div');
     filters.className = 'filters';
 
-    const labels = { all: "All", aero: "Aero", konachan: "Konachan"};
+    const labels = { all: "All", aero: "Aero", konachan: "Konachan", unsorted: "Unsorted"};
     const options = ["all", ...folders.map(f => f.split("/")[1])];
 
     options.forEach(key => {
